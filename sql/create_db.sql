@@ -23,7 +23,7 @@ CREATE TABLE users (
     gender ENUM('MASCULINO','FEMENINO','OTRO'),
     age TINYINT NOT NULL,
     email VARCHAR(255) NOT NULL,
-    CONSTRAINT pk_users PRIMARY KEY (user_id),
+    PRIMARY KEY (user_id),
     CONSTRAINT ck_users_rn01_adult_age CHECK (age >= 18),
     CONSTRAINT uq_users_rn02_email UNIQUE (email)
 );
